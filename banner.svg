@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-label="姜艺鑫 · AI 产品经理">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F2E9"/>
+      <stop offset="1" stop-color="#ECE3D1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.3" r="0.55">
+      <stop offset="0" stop-color="#BF4F2C" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#BF4F2C" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip"><rect width="1600" height="420"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="420" fill="url(#bg)"/>
+  <rect width="1600" height="420" fill="url(#glow)"/>
+
+  <g clip-path="url(#clip)" fill="none" stroke="#BF4F2C" stroke-width="1.2">
+    <circle cx="1320" cy="210" r="48" opacity="0.6"/>
+    <circle cx="1320" cy="210" r="92" opacity="0.46"/>
+    <circle cx="1320" cy="210" r="136" opacity="0.34"/>
+    <circle cx="1320" cy="210" r="180" opacity="0.24"/>
+    <circle cx="1320" cy="210" r="224" opacity="0.16"/>
+    <circle cx="1320" cy="210" r="268" opacity="0.1"/>
+    <circle cx="1320" cy="210" r="118" stroke-dasharray="2 9" opacity="0.55"/>
+    <circle cx="1440" cy="210" r="5" fill="#BF4F2C" stroke="none" opacity="0.75"/>
+    <circle cx="1182" cy="290" r="3" fill="#BF4F2C" stroke="none" opacity="0.5"/>
+  </g>
+
+  <rect x="96" y="82" width="58" height="5" rx="2.5" fill="#BF4F2C"/>
+  <text x="96" y="128" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="17" letter-spacing="5" fill="#8A8274">AI PRODUCT MANAGER · CLASS OF 2027</text>
+
+  <text x="90" y="262" font-family="'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', SimSun, serif" font-size="126" font-weight="700" letter-spacing="2" fill="#1C1A16">姜艺鑫</text>
+  <text x="510" y="252" font-family="Georgia, 'Times New Roman', serif" font-size="42" letter-spacing="2" fill="#524C42">JIANG YIXIN</text>
+
+  <text x="96" y="330" font-family="'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', SimSun, serif" font-size="28" fill="#524C42">快手快影 AI 封面 · 韶音新品调研 · 天风电新研究 · 自建金融知识库 Agent</text>
+
+  <text x="96" y="382" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2.5" fill="#8A8274">RAG / AGENT / PROMPT / 0-1 PRODUCT</text>
+  <text x="1504" y="382" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="15" letter-spacing="1.5" fill="#9C3C1F">github.com/JiangYixin8418</text>
+</svg>
